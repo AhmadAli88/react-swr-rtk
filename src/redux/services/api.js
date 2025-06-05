@@ -1,7 +1,7 @@
 import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
 
 const baseQuery = fetchBaseQuery({
-  baseUrl: import.meta.env.VITE_API_BASE_URL || "https://api.zealdrivensolutions.ai/api",
+  baseUrl: import.meta.env.VITE_API_BASE_URL || "Your API Base URL",
   prepareHeaders: (headers, { getState }) => {
     const token = getState().auth.token;
     if (token) {
